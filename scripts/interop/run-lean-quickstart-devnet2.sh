@@ -4,7 +4,7 @@ set -euo pipefail
 root_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 quickstart_dir="${NLEAN_QUICKSTART_DIR:-$root_dir/vendor/lean-quickstart}"
 network_dir="local-devnet-nlean"
-network_name="${NLEAN_NETWORK_NAME:-devnet0}"
+network_name="${NLEAN_NETWORK_NAME:-devnet2}"
 nodes="nlean_0,ethlambda_0"
 with_metrics="true"
 nlean_setup="${NLEAN_QUICKSTART_SETUP:-docker}"
@@ -26,7 +26,7 @@ Usage:
 Options:
   --quickstart-dir PATH   Path to lean-quickstart checkout (default: vendor/lean-quickstart)
   --network-dir NAME      Network directory under lean-quickstart (default: local-devnet-nlean)
-  --network-name NAME     Gossip network name for nlean topics (default: devnet0)
+  --network-name NAME     Gossip network name for nlean topics (default: devnet2)
   --nodes CSV             Node list for spin-node.sh (default: nlean_0,ethlambda_0)
   --nlean-setup MODE      nlean run mode: binary|docker (default: docker)
   --nlean-docker-image    Docker image tag used when nlean-setup=docker (default: nlean-local:devnet2)
